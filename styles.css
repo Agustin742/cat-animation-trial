@@ -1,0 +1,53 @@
+:root {
+  --pixel-size:16px;
+}
+
+body {
+  background: #222;
+}
+
+.head {
+  width: 32px;
+  height: 32px;
+}
+
+.body {
+  width: 14px;
+  height: 14px;
+  margin-left: var(--pixel-size);
+  position: relative;
+}
+
+.paw {
+  width: 6px;
+  height: 6px;
+  margin-left: calc(11 * var(--pixel-size));
+  position: absolute;
+  z-index: -2;
+  animation: saludar linear 2s infinite;
+  transform-origin: left center;
+}
+
+.pixel {
+  width: var(--pixel-size);
+  height: var(--pixel-size);
+  box-shadow: var(--shadow);
+}
+
+@keyframes saludar {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(10deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(-10deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
