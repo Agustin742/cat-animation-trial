@@ -51,3 +51,43 @@ body {
     transform: rotate(0deg);
   }
 }
+
+:root {
+  --cat-primary: #ffb347;
+  --cat-shadow: #e6953b;
+  --cat-light: #ffd08a;
+
+  --cat-scale: 1;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding-top: 2rem;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+  background: #111;
+  border-radius: 1rem;
+}
+
+.controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: white;
+  font-family: sans-serif;
+  font-size: 0.9rem;
+}
+
+.cat-wrapper {
+  position: relative;
+  transform: scale(var(--cat-scale));
+  transform-origin: top center;
+}
