@@ -7,6 +7,49 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="controls">
+      <label>
+        Color principal
+        <input type="color" id="cat-primary" value="#ffb347" />
+      </label>
+
+      <label>
+        Sombra
+        <input type="color" id="cat-shadow" value="#e6953b" />
+      </label>
+
+      <label>
+        Color claro
+        <input type="color" id="cat-light" value="#ffd08a" />
+      </label>
+
+      <label>
+        Escala
+        <input
+          type="range"
+          id="cat-scale"
+          min="0.5"
+          max="4"
+          step="0.1"
+          value="1"
+        />
+      </label>
+    </div>
+
+    <div class="cat-wrapper">
+      <div class="head">
+        <div class="pixel"></div>
+      </div>
+
+      <div class="body">
+        <div class="pixel"></div>
+
+        <div class="paw">
+          <div class="pixel"></div>
+        </div>
+      </div>
+    </div>
+
     <div class="head">
       <div class="pixel"></div>
     </div>
